@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To do list</title>
+    <link rel="stylesheet" href="tolist.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    
+</head>
+<body>
+    <div class="container">
+
+        <div class="inicio"><!--perfil-->
+            <div id="fecha">09 de agosto</div>
+                <h1>To do list</h1>
+                <p>Vamos tu puedes!</p><!--span-->
+        </div>
+
+
+            <div class="addtarea"><!--agregar tarea-->
+                <input type="text" id="input" placeholder="agrega una actividad">
+                <i id="btn-enter" class="fas fa-plus-circle"></i>
+            </div>
+
+            <div class="tareas"><!--seccion tarea-->
+                <h3>Tareas Pendientes</h3>
+                <ul id="lista">
+                    <!--<li>
+                    <i class="far fa-circle co" data="realizado" id="0"></i>
+                    <p class="text">Hacer Tarea</p>
+                    <i class="fas fa-trash de" data="eliminado" id="0"></i>
+                    </li>-->
+                </ul>
+            </div>
+        </div>
+        <script src="todolist.js"></script>
+</body>
+</html>

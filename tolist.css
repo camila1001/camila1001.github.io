@@ -1,0 +1,123 @@
+@import url('https://fonts.googleapis.com/css2?family=Luckiest+Guy&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Playwrite+AU+QLD:wght@100..400&display=swap');
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+:root {
+    --white: #fafafb;
+    --purple: #7e1fa3; /* Morado suave */
+    --turquoise: #449acce8; /* Turquesa fresco */
+    --black: #293e9c;  /* Negro suave (gris carbón) */
+    --blue: #cacc3a;   /* Azul medianoche */
+}
+
+body {
+    background: linear-gradient(to bottom, var(--purple), var(--blue));
+    height: 100vh;   
+    font-family: 'Luckiest Guy', sans-serif;
+    font-size: 28px;
+    letter-spacing: 3px; 
+}
+
+.container {
+    max-width: 100%;
+    width: 600px;
+    height: 600px;
+    margin: 0 auto;
+}
+
+/* INICIO */
+.inicio h1 {
+    color: var(--white);
+    font-size: 70px;
+}
+
+.inicio p {
+    color: var(--white);
+    letter-spacing: 3px;
+    font-size: 30px;
+}
+
+#fecha {
+    color: var(--white);
+    padding: 50px 0 5px 0px;
+    font-size: 30px;
+    letter-spacing: 3px; 
+}
+
+/* AGREGAR TAREA */
+.addtarea {
+    background-color: var(--white);
+    border-radius: 15px;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    gap: 70px;
+    padding: 10px;
+    margin: 40px 0;
+}
+
+.addtarea input {
+    width: 100%;
+    height: 100%;
+    border-radius: 8px;
+    border: none;
+    background-color: var(--white);
+    padding-left: 10px;
+    font-size: 1.2rem;
+}
+
+.addtarea input::placeholder {
+    font-size: 1.2rem;
+    color: var(--purple);
+}
+
+.addtarea i {
+    font-size: 55px;
+    color: var(--purple);
+}
+
+.addtarea i:hover {
+    transform: scale(1.1);
+    cursor: pointer;
+}
+
+/* SECCION DE TAREA */
+.tareas h3 {
+    color: var(--white);
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+}
+
+.tareas li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: linear-gradient(to bottom, var(--turquoise), var(--black));
+    border-radius: 15px;
+    padding: 10px;
+    color: var(--white);
+    margin: 5px 0;
+    font-size: 1.3rem;
+}
+
+.tareas i {
+    font-size: 28px;
+}
+
+.tareas > ul p {
+    font-size: 1.3rem;
+}
+
+.tareas i:hover {
+    color: var(--blue);
+    cursor: pointer;
+}
+
+.line-through {
+    text-decoration: line-through;
+    color: var(--blue);
+}
+
